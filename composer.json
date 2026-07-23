@@ -1,0 +1,21 @@
+{
+    "name": "e-weaver/query-builder",
+    "description": "A fluent, highly secure Database Query Builder for PHP and MySQL.",
+    "type": "library",
+    "require": {
+        "php": ">=7.4.0",
+        "ext-pdo": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Eweaver\\QueryBuilder\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "e-weaver",
+            "email": "developer@eweaver.in"
+        }
+    ],
+    "minimum-stability": "stable"
+}
